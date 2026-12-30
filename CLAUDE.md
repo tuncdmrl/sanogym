@@ -39,7 +39,7 @@ Görünümü değiştiren işte 360, 390, 820 ve 1440 px genişlikte ekran gör�
 - [ ] Üyelik / fiyat bilgisi (yayınlanmak isteniyorsa)
 - [x] Yüksek çözünürlüklü fotoğraflar (Instagram gönderisinden alındı)
 - [ ] Logonun orijinal dosyası (SVG / PDF)
-- [ ] Alan adı (`siteAdresi`)
+- [x] Yayın adresi: https://sanofitnisantasi.vercel.app (özel alan adı alınırsa `siteAdresi` değişecek)
 - [ ] Branş metinlerinin salon tarafından onayı
 - [ ] İstenirse yeni bölümler: eğitmenler, ders programı, İngilizce
 

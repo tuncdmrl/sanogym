@@ -54,7 +54,7 @@ export const bilgi: Bilgi = {
     profil: 'https://www.instagram.com/sanofitnisantasi/',
     mesaj: 'https://ig.me/m/sanofitnisantasi',
   },
-  siteAdresi: null,
+  siteAdresi: 'https://sanofitnisantasi.vercel.app',
   adres: { satir: 'Meşrutiyet Mahallesi, Kodaman Sokak No: 98', ilce: 'Şişli', postaKodu: '34363' },
   koordinat: null,
   haritaBaglantisi: null,
