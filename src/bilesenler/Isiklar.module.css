@@ -1,0 +1,55 @@
+/* Yığın bağlamı oluşturma (z-index, transform, filter yok): hero'da çubuklar yazının önünden ve arkasından geçer. */
+.alan {
+  position: relative;
+  aspect-ratio: 1;
+  --kalinlik: clamp(7px, 1.1vw, 15px);
+}
+.cubuk {
+  position: absolute;
+  height: var(--kalinlik);
+  translate: -50% -50%;
+  background: linear-gradient(color-mix(in srgb, var(--isik) 72%, white), var(--isik));
+  box-shadow:
+    0 0 0.5rem color-mix(in srgb, var(--isik) 70%, transparent),
+    0 0 2rem color-mix(in srgb, var(--isik) 45%, transparent),
+    0 0 6rem color-mix(in srgb, var(--isik) 40%, transparent);
+  transition:
+    left 0.7s cubic-bezier(0.6, 0, 0.1, 1),
+    top 0.7s cubic-bezier(0.6, 0, 0.1, 1),
+    width 0.7s cubic-bezier(0.6, 0, 0.1, 1),
+    rotate 0.7s cubic-bezier(0.6, 0, 0.1, 1);
+}
+/* Işığın takılı olduğu siyah alüminyum profil */
+.cubuk::before {
+  content: '';
+  position: absolute;
+  inset: -45% 0 100%;
+  background: #04050c;
+}
+.yanarak .cubuk {
+  animation:
+    yan 0.5s calc(0.25s + var(--sira) * 0.16s) both,
+    salin 11s calc(var(--sira) * -1.7s) ease-in-out infinite alternate;
+}
+@keyframes yan {
+  0% {
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.8;
+  }
+  50% {
+    opacity: 0.25;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes salin {
+  from {
+    transform: rotate(-0.7deg);
+  }
+  to {
+    transform: rotate(0.7deg);
+  }
+}

@@ -1,0 +1,49 @@
+.bolum {
+  --dugme-zemin: var(--murekkep);
+  --dugme-metin: var(--krem);
+  --dugme-ustunde: #2f35c9;
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  display: grid;
+  justify-items: start;
+  padding: var(--bosluk) var(--kenar) clamp(4rem, 8vw, 7rem);
+  background: var(--krem);
+  color: var(--murekkep);
+}
+.karalama {
+  position: absolute;
+  z-index: -1;
+  top: 0.5rem;
+  right: -4%;
+  width: min(54vw, 38rem);
+}
+.baslik {
+  max-width: 7ch;
+  font-size: clamp(3.75rem, 14vw, 12rem);
+  font-weight: 900;
+  line-height: 0.92;
+}
+.fiyat {
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+  font: 700 clamp(1.5rem, 3vw, 2.5rem) / 1.15 var(--yazi);
+  font-stretch: 115%;
+  text-wrap: balance;
+}
+.eksik {
+  margin-top: 0.75rem;
+  font-size: 1.125rem;
+  color: var(--krem-metin);
+}
+.bolum > a {
+  margin-top: 1.75rem;
+}
+
+@media (min-width: 900px) {
+  .karalama {
+    top: 1.5rem;
+    right: auto;
+    left: min(46vw, 48rem);
+    width: min(46vw, 40rem);
+  }
+}

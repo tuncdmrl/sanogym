@@ -1,0 +1,127 @@
+/* Türkçe harfler iki dosyaya bölünür: ı ç ö ü latin'de, İ ş ğ latin-ext'te. */
+@font-face {
+  font-family: 'Mona Sans';
+  src: url('./assets/fonts/mona-sans-latin-standard-normal.woff2') format('woff2');
+  font-weight: 200 900;
+  font-stretch: 75% 125%;
+  font-display: swap;
+  unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+20AC;
+}
+@font-face {
+  font-family: 'Mona Sans';
+  src: url('./assets/fonts/mona-sans-latin-ext-standard-normal.woff2') format('woff2');
+  font-weight: 200 900;
+  font-stretch: 75% 125%;
+  font-display: swap;
+  unicode-range: U+100-130, U+132-148, U+14A-151, U+154-17E, U+20BA;
+}
+:root {
+  --gece: #0b0d22;
+  --beton: #1b1e3b;
+  --krem: #f3f2ee;
+  --murekkep: #0c0c10;
+  --gece-metin: #c3c5d8;
+  --krem-metin: #44434a;
+  --turkuaz: #12dedc;
+  --elektrik: #4651ff;
+  --mor: #e02bd8;
+  --karalama: #e5432a;
+
+  /* Tek aile, iki ses: başlıklar geniş ve kalın, gövde normal genişlikte */
+  --yazi: 'Mona Sans', 'Helvetica Neue', Arial, sans-serif;
+
+  --kenar: clamp(1.25rem, 4.5vw, 4.5rem);
+  --bosluk: clamp(5rem, 11vw, 10rem);
+  --bar: 4.25rem;
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--bar);
+  -webkit-text-size-adjust: 100%;
+}
+/* Büyütülmüş fotoğraf açıkken arkadaki sayfa kaymasın */
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+body {
+  margin: 0;
+  background: var(--gece);
+  color: var(--krem);
+  font: 400 1.0625rem/1.6 var(--yazi);
+  -webkit-font-smoothing: antialiased;
+}
+h1,
+h2,
+h3,
+p,
+dl,
+dd,
+figure {
+  margin: 0;
+}
+h2 {
+  font: 800 clamp(2.5rem, 7vw, 5.5rem) / 1 var(--yazi);
+  font-stretch: 125%;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+a {
+  color: inherit;
+}
+button {
+  font: inherit;
+  color: inherit;
+}
+:focus-visible {
+  outline: 3px solid var(--turkuaz);
+  outline-offset: 4px;
+}
+#icerik:focus {
+  outline: none;
+}
+
+.gizli {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.icerige-gec {
+  position: fixed;
+  z-index: 100;
+  top: 0.5rem;
+  left: 0.5rem;
+  padding: 0.75rem 1rem;
+  background: var(--krem);
+  color: var(--murekkep);
+  transform: translateY(-200%);
+}
+.icerige-gec:focus {
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

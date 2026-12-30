@@ -1,0 +1,74 @@
+.bolum {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  display: grid;
+  /* Galeri şeridi bölümü genişletmesin, kendi içinde kaysın */
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+  padding-block: var(--bosluk);
+}
+.giris {
+  display: grid;
+  padding-inline: var(--kenar);
+}
+.yazi {
+  position: relative;
+  z-index: 2;
+}
+.yazi p {
+  max-width: 30rem;
+  margin-top: 1.5rem;
+  font-size: 1.25rem;
+  line-height: 1.5;
+  color: var(--gece-metin);
+}
+.tavan {
+  position: relative;
+  container-type: inline-size;
+}
+.tavan img {
+  position: relative;
+  width: 100%;
+}
+/* Fotoğraftaki neon, çerçevenin kenarından sayfaya doğru devam eder */
+.isik {
+  position: absolute;
+  width: calc(var(--uzunluk) * 1cqw);
+  max-width: 6.5rem;
+  height: calc(var(--kalinlik) * 1cqw);
+  margin-top: calc(var(--kalinlik) * -0.5cqw);
+  transform-origin: 0 50%;
+  /* Birleşme yeri görünmesin: çubuk biraz fotoğrafın altından başlar */
+  transform: translateX(-3cqw);
+  background: var(--isik);
+  box-shadow:
+    0 0 1.5rem color-mix(in srgb, var(--isik) 45%, transparent),
+    0 0 5rem color-mix(in srgb, var(--isik) 35%, transparent);
+}
+.tavan {
+  width: 84%;
+  max-width: 34rem;
+  margin: 6rem 0 0 auto;
+}
+
+@media (min-width: 900px) {
+  .isik {
+    max-width: none;
+  }
+  .giris {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    column-gap: 1.5rem;
+  }
+  .yazi {
+    align-self: end;
+  }
+  .yazi h2 {
+    font-size: clamp(3.5rem, 7.6vw, 8rem);
+  }
+  .tavan {
+    width: 100%;
+    max-width: 44rem;
+    margin-top: 5rem;
+  }
+}

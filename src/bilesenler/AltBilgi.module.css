@@ -1,0 +1,39 @@
+/* Logonun zemini krem olduğu için alt bilgi de krem; logo çerçevesiz oturur */
+.alt {
+  padding: 0 var(--kenar) 1rem;
+  background: var(--krem);
+  color: var(--murekkep);
+}
+.satir {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 1rem;
+}
+.alt img {
+  margin-left: -1.25rem;
+}
+.alt a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  text-underline-offset: 0.3em;
+}
+.alt a:focus-visible {
+  outline-color: #2f35c9;
+}
+.hesap {
+  font-weight: 600;
+}
+.imza {
+  font-size: 0.9375rem;
+  color: var(--krem-metin);
+}
+/* Sitenin yapımcısı: en altta, tek başına, küçük puntoyla */
+.yapan {
+  margin-top: 1.75rem;
+  font-size: 0.75rem;
+  text-align: center;
+  color: var(--krem-metin);
+}

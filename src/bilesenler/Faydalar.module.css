@@ -1,0 +1,68 @@
+.bolum {
+  padding: 0 var(--kenar) var(--bosluk);
+}
+.baslik {
+  font-size: clamp(1.5rem, 2.6vw, 2.25rem);
+  font-weight: 600;
+  font-stretch: 110%;
+  letter-spacing: 0;
+}
+.govde {
+  margin-top: 1.5rem;
+}
+.ortak,
+.sozcuk {
+  font: 800 clamp(2.9rem, 8.6vw, 8rem) / 1 var(--yazi);
+  letter-spacing: -0.02em;
+}
+.ortak {
+  font-stretch: 75%;
+  color: #8e92b8;
+}
+.liste {
+  display: grid;
+  gap: 1.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.sozcuk {
+  margin: 0;
+  font-stretch: 125%;
+}
+.liste p {
+  margin-top: 0.35rem;
+  font-size: 1.125rem;
+  color: var(--gece-metin);
+}
+/* Açılıştaki "SANO" yazısına vuran ışıkların aynısı */
+.mor {
+  color: #f0a6f5;
+}
+.elektrik {
+  color: #aab0ff;
+}
+.turkuaz {
+  color: #8ff3f0;
+}
+.krem {
+  color: var(--krem);
+}
+
+@media (min-width: 900px) {
+  .govde {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 0.22em;
+    font-size: clamp(2.9rem, 8.6vw, 8rem);
+  }
+  /* "Daha" yerinde kalır, sıfatlar yanından geçer */
+  .ortak {
+    position: sticky;
+    top: calc(var(--bar) + 1rem);
+    align-self: start;
+  }
+  .liste {
+    gap: 2.25rem;
+  }
+}

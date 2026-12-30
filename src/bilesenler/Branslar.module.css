@@ -1,0 +1,145 @@
+.bolum {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  overflow: clip;
+  padding: var(--bosluk) var(--kenar);
+}
+.baslik {
+  font-size: clamp(1.5rem, 2.6vw, 2.25rem);
+  font-weight: 600;
+  font-stretch: 110%;
+  letter-spacing: 0;
+}
+.sekmeler {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: baseline;
+  gap: 0.35em;
+  margin-top: 0.75rem;
+  font-size: clamp(1.9rem, 10vw, 4rem);
+}
+/* Seçilen branşın adı genişler, ötekiler sıkışır */
+.sekme {
+  padding: 0.2em 0;
+  border: 0;
+  background: none;
+  font: 800 1em/1 var(--yazi);
+  font-stretch: 75%;
+  letter-spacing: -0.02em;
+  text-align: left;
+  color: #8e92b8;
+  cursor: pointer;
+  transition: font-stretch 0.5s cubic-bezier(0.6, 0, 0.1, 1);
+}
+.sekme:hover,
+.sekme[aria-selected='true'] {
+  color: var(--krem);
+}
+.sekme[aria-selected='true'] {
+  font-stretch: 125%;
+}
+.sahne {
+  width: min(84%, 24rem);
+  margin: -0.5rem auto 0;
+}
+/* Çubukların duvara vuran ışığı */
+.sahne::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: -45%;
+  background: radial-gradient(closest-side, var(--isik), transparent);
+  opacity: 0.2;
+}
+/* Paneller üst üste durur: seçim değişince sayfanın boyu oynamaz */
+.paneller {
+  display: grid;
+  max-width: 34rem;
+  color: var(--gece-metin);
+}
+.panel {
+  grid-area: 1 / 1;
+  visibility: hidden;
+}
+.acik {
+  visibility: visible;
+}
+.panel p {
+  font-size: 1.125rem;
+}
+.panel dl {
+  padding-top: 1.25rem;
+}
+.panel dt {
+  font-weight: 600;
+  color: var(--krem);
+}
+.panel dd + dt {
+  margin-top: 0.75rem;
+}
+
+.fotolar {
+  display: grid;
+  margin-top: 2rem;
+}
+.fotolar figure {
+  grid-area: 1 / 1;
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+.fotolar .acikFoto {
+  opacity: 1;
+}
+.fotolar img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 50% 70%;
+}
+
+@media (min-width: 900px) {
+  .bolum {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr;
+    column-gap: 4vw;
+  }
+  .sekmeler {
+    flex-direction: column;
+    gap: 0;
+    font-size: clamp(4.5rem, 7.4vw, 7rem);
+  }
+  .sekme {
+    padding: 0.1em 0;
+  }
+  .sahne {
+    grid-area: 1 / 2 / 4;
+    align-self: center;
+    width: 100%;
+    max-width: 38rem;
+    margin: 0 auto;
+  }
+  .paneller {
+    margin-top: 2rem;
+  }
+}
+
+/* Geniş ekranda fotoğraf, çubukların ışığının vurduğu yerde durur */
+@media (min-width: 1200px) {
+  .bolum {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.8fr) minmax(0, 1.15fr);
+    column-gap: 3vw;
+  }
+  .sahne {
+    grid-column: 3;
+  }
+  .fotolar {
+    grid-area: 1 / 2 / 4;
+    align-self: center;
+    margin-top: 0;
+  }
+  .fotolar img {
+    aspect-ratio: 3 / 4;
+  }
+}

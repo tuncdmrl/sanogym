@@ -1,0 +1,100 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: min(calc(100svh - var(--bar)), 60rem);
+  padding: 1rem var(--kenar) clamp(1.75rem, 4vw, 3rem);
+}
+.isiklar {
+  position: absolute;
+  top: -4%;
+  left: 50%;
+  width: 118vw;
+  margin-left: -59vw;
+}
+.ad {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  /* Dar ekranda uzun ve sıkışık, geniş ekranda yayvan: iki durumda da satırı doldurur */
+  font: 900 49.5vw/0.74 var(--yazi);
+  font-stretch: 75%;
+  letter-spacing: -0.02em;
+  margin-left: -0.015em;
+}
+.sonuk,
+.yanik {
+  grid-area: 1 / 1;
+  /* Zemin yazıya kırpıldığı için kutu harflerin tepesini de kapsamalı */
+  padding-block: 0.12em 0.04em;
+  margin-block: -0.12em -0.04em;
+}
+.sonuk {
+  color: #252949;
+}
+.yanik {
+  color: transparent;
+  background:
+    radial-gradient(38% 90% at 62% 0%, #8ff3f0, transparent),
+    radial-gradient(30% 80% at 4% 10%, #f0a6f5, transparent),
+    radial-gradient(26% 70% at 100% 0%, #aab0ff, transparent), var(--krem);
+  background-clip: text;
+  -webkit-background-clip: text;
+  animation: aydinlan 1.3s 0.4s both;
+}
+@keyframes aydinlan {
+  0% {
+    opacity: 0;
+  }
+  40% {
+    opacity: 0.35;
+  }
+  55% {
+    opacity: 0.25;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+.alt {
+  position: relative;
+  z-index: 4;
+  display: grid;
+  gap: 1.5rem;
+  margin-top: clamp(1.75rem, 4vw, 3rem);
+}
+.cumle {
+  max-width: 22ch;
+  text-wrap: balance;
+  font: 600 1.5rem/1.25 var(--yazi);
+  font-stretch: 110%;
+}
+.eylemler {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.75rem;
+}
+
+@media (min-width: 800px) and (min-aspect-ratio: 1/1) {
+  .isiklar {
+    top: -14vw;
+    left: auto;
+    right: 6vw;
+    width: 72vw;
+    margin: 0;
+  }
+  .ad {
+    font-size: 27.8vw;
+    font-stretch: 125%;
+  }
+  .alt {
+    grid-template-columns: 1fr auto;
+    align-items: end;
+  }
+  .cumle {
+    font-size: clamp(1.5rem, 2.2vw, 2.25rem);
+  }
+}
