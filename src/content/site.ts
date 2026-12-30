@@ -19,8 +19,9 @@ export interface CalismaSaati {
   gunler: string
   /** Google için gün kodları: Mo Tu We Th Fr Sa Su */
   kodlar: string[]
-  acilis: string
-  kapanis: string
+  /** "07:00" biçiminde; o gün kapalıysa ikisi de null */
+  acilis: string | null
+  kapanis: string | null
 }
 
 export interface Bilgi {
@@ -61,7 +62,11 @@ export const bilgi: Bilgi = {
   telefon: '+90 554 897 44 44',
   whatsapp: '905548974444',
   eposta: null,
-  saatler: null,
+  saatler: [
+    { gunler: 'Hafta içi', kodlar: ['Mo', 'Tu', 'We', 'Th', 'Fr'], acilis: '07:00', kapanis: '22:00' },
+    { gunler: 'Cumartesi', kodlar: ['Sa'], acilis: '09:00', kapanis: '19:00' },
+    { gunler: 'Pazar', kodlar: ['Su'], acilis: null, kapanis: null },
+  ],
   uyelik: null,
 }
 
@@ -185,6 +190,8 @@ export interface Metinler {
     adresYok: string
     adresSor: string
     yolTarifi: string
+    /** Kapalı olan günün yanında yazar */
+    kapali: string
     whatsappYaz: string
     haritaBasligi: string
     haritayiAc: string
@@ -296,6 +303,7 @@ export const tr: Metinler = {
     adresYok: "Açık adresi Instagram'dan gönderelim.",
     adresSor: 'Açık adres için yaz',
     yolTarifi: 'Yol tarifi al',
+    kapali: 'Kapalı',
     whatsappYaz: "WhatsApp'tan yaz",
     haritaBasligi: 'Harita: Nişantaşı, İstanbul',
     haritayiAc: 'Haritayı gezmek için dokun',

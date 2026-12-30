@@ -65,9 +65,6 @@ export function Konum() {
     <section id="konum" className={s.bolum}>
       <div className={s.yazi}>
         <h2>{m.baslik}</h2>
-        <p className={s.semt}>
-          {bilgi.semt}, {bilgi.sehir}
-        </p>
         {!adres && !tarif && <p>{m.adresYok}</p>}
         {(adres || telefon || whatsapp || eposta || saatler || uyelik) && (
           <dl>
@@ -80,7 +77,7 @@ export function Konum() {
               <Satir ad={etiketler.saatler}>
                 {saatler.map((x) => (
                   <span key={x.gunler} className={s.saat}>
-                    {x.gunler}: {x.acilis} – {x.kapanis}
+                    {x.gunler}: {x.acilis && x.kapanis ? `${x.acilis.replace(':', '.')} – ${x.kapanis.replace(':', '.')}` : m.kapali}
                   </span>
                 ))}
               </Satir>

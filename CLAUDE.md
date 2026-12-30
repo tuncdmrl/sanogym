@@ -35,7 +35,7 @@ Görünümü değiştiren işte 360, 390, 820 ve 1440 px genişlikte ekran gör�
 - [x] Açık adres (Meşrutiyet Mah., Kodaman Sok. No: 9B, Şişli — müşteri teyit etti)
 - [x] Telefon ve WhatsApp (2026-12-30)
 - [ ] E-posta; Google Haritalar'daki işletme bağlantısı (varsa)
-- [ ] Çalışma saatleri
+- [x] Çalışma saatleri (hafta içi 07.00–22.00, cumartesi 09.00–19.00, pazar kapalı)
 - [ ] Üyelik / fiyat bilgisi (yayınlanmak isteniyorsa)
 - [x] Yüksek çözünürlüklü fotoğraflar (Instagram gönderisinden alındı)
 - [ ] Logonun orijinal dosyası (SVG / PDF)

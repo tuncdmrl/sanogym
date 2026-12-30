@@ -15,11 +15,6 @@
   font-size: clamp(2.1rem, 4.6vw, 4.5rem);
   color: var(--krem);
 }
-.semt {
-  font-size: 1.5rem;
-  font-weight: 600;
-  color: var(--krem);
-}
 .yazi dl {
   display: grid;
   gap: 0.9rem;

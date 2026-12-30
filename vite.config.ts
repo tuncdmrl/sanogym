@@ -35,7 +35,10 @@ function seoEtiketleri(): Plugin {
         hasMap: bilgi.haritaBaglantisi ?? undefined,
         telephone: bilgi.telefon ?? undefined,
         email: bilgi.eposta ?? undefined,
-        openingHours: bilgi.saatler?.map((s) => `${s.kodlar.join(',')} ${s.acilis}-${s.kapanis}`),
+        // Kapalı günler listeye girmez
+        openingHours: bilgi.saatler
+          ?.filter((s) => s.acilis && s.kapanis)
+          .map((s) => `${s.kodlar.join(',')} ${s.acilis}-${s.kapanis}`),
       }
 
       const meta = (attrs: Record<string, string>) => ({ tag: 'meta', attrs, injectTo: 'head' as const })
