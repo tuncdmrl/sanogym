@@ -58,8 +58,8 @@ export const bilgi: Bilgi = {
   adres: { satir: 'Meşrutiyet Mahallesi, Kodaman Sokak No: 98', ilce: 'Şişli', postaKodu: '34363' },
   koordinat: null,
   haritaBaglantisi: null,
-  telefon: null,
-  whatsapp: null,
+  telefon: '+90 531 870 68 81',
+  whatsapp: '905318706881',
   eposta: null,
   saatler: null,
   uyelik: null,
@@ -185,6 +185,7 @@ export interface Metinler {
     adresYok: string
     adresSor: string
     yolTarifi: string
+    whatsappYaz: string
     haritaBasligi: string
     haritayiAc: string
     etiketler: {
@@ -202,6 +203,8 @@ export interface Metinler {
     /** {konular} yerine henüz bilinmeyen bilgiler gelir */
     eksikCumlesi: string
     konular: { saatler: string; telefon: string }
+    /** WhatsApp numarası girilmişse çıkan düğme */
+    whatsappDugme: string
     dugme: string
   }
   altBilgi: { imza: string; imzaAdi: string; imzaBaglantisi: string }
@@ -293,6 +296,7 @@ export const tr: Metinler = {
     adresYok: "Açık adresi Instagram'dan gönderelim.",
     adresSor: 'Açık adres için yaz',
     yolTarifi: 'Yol tarifi al',
+    whatsappYaz: "WhatsApp'tan yaz",
     haritaBasligi: 'Harita: Nişantaşı, İstanbul',
     haritayiAc: 'Haritayı gezmek için dokun',
     etiketler: {
@@ -310,6 +314,7 @@ export const tr: Metinler = {
     eksikCumlesi: '{konular} için de yazabilirsin.',
     konular: { saatler: 'çalışma saatleri', telefon: 'telefon numarası' },
     dugme: 'Bize ulaşın',
+    whatsappDugme: "WhatsApp'tan yaz",
   },
   altBilgi: {
     imza: 'Created by',

@@ -35,9 +35,6 @@
   font-size: 1.125rem;
   color: var(--krem-metin);
 }
-.bolum > a {
-  margin-top: 1.75rem;
-}
 
 @media (min-width: 900px) {
   .karalama {
@@ -46,4 +43,10 @@
     left: min(46vw, 48rem);
     width: min(46vw, 40rem);
   }
+}
+.dugmeler {
+  margin-top: 1.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
 }

@@ -32,11 +32,13 @@ Görünümü değiştiren işte 360, 390, 820 ve 1440 px genişlikte ekran gör�
 
 İlk sürüm hazır (2026-12-30). Müşteriden beklenenler:
 
-- [ ] Açık adres ve ilçe, Google Haritalar bağlantısı / gömme adresi
-- [ ] Telefon, WhatsApp, e-posta
+- [x] Açık adres (Meşrutiyet Mah., Kodaman Sok. No: 98, Şişli — sokak adının yazımını müşteri teyit etmeli)
+- [x] Telefon ve WhatsApp (2026-12-30)
+- [ ] E-posta; Google Haritalar'daki işletme bağlantısı (varsa)
 - [ ] Çalışma saatleri
 - [ ] Üyelik / fiyat bilgisi (yayınlanmak isteniyorsa)
-- [ ] Yüksek çözünürlüklü fotoğraflar (en az 1600 px) ve logonun orijinal dosyası (SVG / PDF)
+- [x] Yüksek çözünürlüklü fotoğraflar (Instagram gönderisinden alındı)
+- [ ] Logonun orijinal dosyası (SVG / PDF)
 - [ ] Alan adı (`siteAdresi`)
 - [ ] Branş metinlerinin salon tarafından onayı
 - [ ] İstenirse yeni bölümler: eğitmenler, ders programı, İngilizce

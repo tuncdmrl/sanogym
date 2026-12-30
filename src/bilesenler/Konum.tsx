@@ -91,7 +91,9 @@ export function Konum() {
             )}
             {whatsapp && (
               <Satir ad={etiketler.whatsapp}>
-                <a href={`https://wa.me/${whatsapp}`}>+{whatsapp}</a>
+                <a href={`https://wa.me/${whatsapp}`} target="_blank" rel="noopener noreferrer">
+                  {m.whatsappYaz}
+                </a>
               </Satir>
             )}
             {eposta && (

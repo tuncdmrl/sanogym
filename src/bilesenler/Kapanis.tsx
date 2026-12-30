@@ -25,7 +25,10 @@ export function Kapanis() {
       <h2 className={s.baslik}>{m.baslik}</h2>
       <p className={s.fiyat}>{m.fiyat}</p>
       {eksik && <p className={s.eksik}>{eksik}</p>}
-      <Baglanti href={bilgi.instagram.mesaj}>{m.dugme}</Baglanti>
+      <div className={s.dugmeler}>
+        {bilgi.whatsapp && <Baglanti href={`https://wa.me/${bilgi.whatsapp}`}>{m.whatsappDugme}</Baglanti>}
+        <Baglanti href={bilgi.instagram.mesaj}>{m.dugme}</Baglanti>
+      </div>
     </section>
   )
 }
