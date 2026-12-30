@@ -81,3 +81,13 @@
     column-gap: 5vw;
   }
 }
+/* WhatsApp satırı: işaret WhatsApp yeşili, yazı bağlantı renginde */
+.yazi dd a.whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.whatsapp svg {
+  flex: none;
+  color: #25d366;
+}

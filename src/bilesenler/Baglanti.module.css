@@ -2,6 +2,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 0.6rem;
   min-height: 3.5rem;
   padding: 0.5rem 1.6rem;
   font-weight: 600;
@@ -37,4 +38,13 @@
   min-height: 2.75rem;
   padding-inline: 1.3rem;
   font-size: 1rem;
+}
+/* WhatsApp'ın kendi yeşili; yazı koyu kalır (beyaz yazı bu yeşilde okunmaz) */
+.whatsapp {
+  --dugme-zemin: #25d366;
+  --dugme-metin: #0b1a12;
+  --dugme-ustunde: #5ee08f;
+}
+.whatsapp svg {
+  flex: none;
 }

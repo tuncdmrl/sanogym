@@ -3,6 +3,7 @@ import { bilgi, metin } from '../content/site.ts'
 import { haritaAdresi, yolTarifi } from '../harita.ts'
 import { Baglanti } from './Baglanti.tsx'
 import s from './Konum.module.css'
+import { WhatsappIkon } from './WhatsappIkon.tsx'
 
 const m = metin.konum
 
@@ -91,7 +92,8 @@ export function Konum() {
             )}
             {whatsapp && (
               <Satir ad={etiketler.whatsapp}>
-                <a href={`https://wa.me/${whatsapp}`} target="_blank" rel="noopener noreferrer">
+                <a className={s.whatsapp} href={`https://wa.me/${whatsapp}`} target="_blank" rel="noopener noreferrer">
+                  <WhatsappIkon boy={20} />
                   {m.whatsappYaz}
                 </a>
               </Satir>
