@@ -32,7 +32,7 @@ Görünümü değiştiren işte 360, 390, 820 ve 1440 px genişlikte ekran gör�
 
 İlk sürüm hazır (2026-12-30). Müşteriden beklenenler:
 
-- [x] Açık adres (Meşrutiyet Mah., Kodaman Sok. No: 98, Şişli — sokak adının yazımını müşteri teyit etmeli)
+- [x] Açık adres (Meşrutiyet Mah., Kodaman Sok. No: 9B, Şişli — müşteri teyit etti)
 - [x] Telefon ve WhatsApp (2026-12-30)
 - [ ] E-posta; Google Haritalar'daki işletme bağlantısı (varsa)
 - [ ] Çalışma saatleri

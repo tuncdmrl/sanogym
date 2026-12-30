@@ -11,12 +11,16 @@
   background: var(--krem);
   color: var(--murekkep);
 }
+.baslikKutu {
+  position: relative;
+}
 .karalama {
   position: absolute;
   z-index: -1;
-  top: 0.5rem;
-  right: -4%;
-  width: min(54vw, 38rem);
+  top: 50%;
+  left: 50%;
+  width: min(125%, 46rem);
+  transform: translate(-50%, -50%);
 }
 .baslik {
   max-width: 7ch;
@@ -36,14 +40,6 @@
   color: var(--krem-metin);
 }
 
-@media (min-width: 900px) {
-  .karalama {
-    top: 1.5rem;
-    right: auto;
-    left: min(46vw, 48rem);
-    width: min(46vw, 40rem);
-  }
-}
 .dugmeler {
   margin-top: 1.75rem;
   display: flex;

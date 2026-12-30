@@ -132,7 +132,6 @@ function Buyutec({ ilk, kapandi }: { ilk: number; kapandi: (sira: number) => voi
   return (
     <dialog ref={pencere} className={s.buyutec} aria-label={m.ad} onClose={() => kapandi(sira)} onKeyDown={tusla}>
       <div className={s.ustSatir}>
-        <p className={s.ad}>{galeri[sira].baslik}</p>
         <Kumanda sira={sira} git={git} />
         <button type="button" className={s.kapat} onClick={() => pencere.current?.close()}>
           {m.kapat}
@@ -175,7 +174,6 @@ export function Galeri() {
           <li key={f.dosya}>
             <button type="button" onClick={() => setAcik(i)}>
               <Resim foto={f} sizes="(min-width: 900px) 28rem, 78vw" />
-              <span className={s.ad}>{f.baslik}</span>
               <span className="gizli"> {m.buyut}</span>
             </button>
           </li>

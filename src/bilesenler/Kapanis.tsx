@@ -21,8 +21,11 @@ export function Kapanis() {
   const eksik = eksikler()
   return (
     <section id="iletisim" className={s.bolum}>
-      <Karalama className={s.karalama} />
-      <h2 className={s.baslik}>{m.baslik}</h2>
+      {/* Logodaki turuncu karalama, başlığın tam arkasında */}
+      <div className={s.baslikKutu}>
+        <Karalama className={s.karalama} />
+        <h2 className={s.baslik}>{m.baslik}</h2>
+      </div>
       <p className={s.fiyat}>{m.fiyat}</p>
       {eksik && <p className={s.eksik}>{eksik}</p>}
       <div className={s.dugmeler}>
